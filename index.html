@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sevinc 💗</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ffd1dc, #ffb6c1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        color: #7a1f3d;
+        text-align: center;
+    }
+
+    .card {
+        background: #fff0f5;
+        padding: 25px;
+        border-radius: 20px;
+        max-width: 380px;
+        width: 90%;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .heart {
+        font-size: 60px;
+        color: #ff4d6d;
+        animation: beat 1.2s infinite;
+    }
+
+    @keyframes beat {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+    }
+
+    h1 {
+        margin: 15px 0 5px;
+        font-size: 32px;
+        color: #c9184a;
+    }
+
+    h2 {
+        margin: 0 0 15px;
+        font-weight: normal;
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .footer {
+        font-size: 14px;
+        color: #a4133c;
+    }
+
+    .floating-hearts span {
+        position: absolute;
+        color: rgba(255, 77, 109, 0.4);
+        animation: float 6s infinite;
+        font-size: 20px;
+    }
+
+    @keyframes float {
+        0% {
+            bottom: -10px;
+            opacity: 0;
+            transform: translateX(0);
+        }
+        50% {
+            opacity: 1;
+        }
+        100% {
+            bottom: 100%;
+            opacity: 0;
+            transform: translateX(30px);
+        }
+    }
+
+    .floating-hearts span:nth-child(1) { left: 20%; animation-delay: 0s; }
+    .floating-hearts span:nth-child(2) { left: 50%; animation-delay: 2s; }
+    .floating-hearts span:nth-child(3) { left: 80%; animation-delay: 4s; }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="heart">💗</div>
+
+    <h1>Sevinc</h1>
+    <h2>Kalbimin En Güzel Yeri</h2>
+
+    <p>
+        Bu sayfa sana küçük bir sürpriz 💕<br>
+        Gülüşün, kalbimi her gün biraz daha güzelleştiriyor.<br>
+        Hayatıma kattığın sevgi için teşekkür ederim.
+    </p>
+
+    <p>
+        Sen benim en tatlı tesadüfüm,<br>
+        en huzurlu mutluluğumsun 🌸
+    </p>
+
+    <div class="footer">
+        Seni çok seviyorum 💖
+    </div>
+
+    <div class="floating-hearts">
+        <span>💗</span>
+        <span>💗</span>
+        <span>💗</span>
+    </div>
+</div>
+
+</body>
+</html>
